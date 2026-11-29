@@ -15,7 +15,7 @@ Applied Mathematics, Data Science & AI (MSc level) · top 1% of my class
 
 ## About
 
-I want to build my career in market risk and quantitative finance. I learn the job by building projects from scratch: every model is implemented by hand, then checked against closed-form results or a reference library.
+I want to build my career in market risk and quantitative finance. I build projects in my free time to understand how the field works.
 
 - Currently building a **market risk engine** in Python (VaR, ES, stress tests, backtesting)
 - Looking for a **6 month internship in market risk / quantitative finance from April 2027**
