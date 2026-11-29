@@ -40,6 +40,6 @@ R and C (basics)
 | Project | Description | Stack |
 | --- | --- | --- |
 | [**market-risk-engine**](https://github.com/LucasDeniau/market-risk-engine) 🚧 | Market risk engine: VaR, Expected Shortfall, stress tests and backtesting. V1 planned for December 2026. | Python · NumPy · pandas |
-| [**garch-volatility**](https://github.com/LucasDeniau/garch-volatility) | GARCH(1,1) estimated by maximum likelihood on 10 years of S&P 500 returns, validated against the arch library, with a 30 day forecast and a conditional VaR. | Python · SciPy · pandas |
+| [**garch-volatility**](https://github.com/LucasDeniau/garch-volatility) | GARCH(1,1) estimated by maximum likelihood on 10 years of S&P 500 returns, with a 30 day forecast and a conditional VaR. | Python · SciPy · pandas |
 | [**markowitz-portfolio**](https://github.com/LucasDeniau/markowitz-portfolio) | Mean-variance optimization on 5 assets: efficient frontier, max Sharpe and min variance portfolios, historical and parametric VaR / CVaR. | Python · SciPy · yfinance |
 | [**black-scholes**](https://github.com/LucasDeniau/black-scholes) | European option pricing with the five Greeks and Monte Carlo (antithetic and control variates). | Python · NumPy · SciPy |
